@@ -1,0 +1,6 @@
+.env
+android
+distributions
+*.log
+.next
+node_modules
